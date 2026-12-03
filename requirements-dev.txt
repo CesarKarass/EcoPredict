@@ -1,3 +1,4 @@
 -r requirements-phase3.txt
 pytest>=8.0
 ruff>=0.5
+plotly>=5.24.0
