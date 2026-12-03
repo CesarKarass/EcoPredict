@@ -1,0 +1,391 @@
+{
+  "completed_folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "source": "SIEM octubre 2025 — datos.gob.mx",
+  "data_file": "/mnt/data/EcoPredict_Fase3_Kit/data/phase3/processed/siem_2025_modelado.csv",
+  "features": [
+    "estado",
+    "municipio",
+    "scian",
+    "cp",
+    "giro"
+  ],
+  "labels": [
+    "0 a 10",
+    "11 a 50",
+    "51 o más"
+  ],
+  "development_rows": 120836,
+  "development_states": [
+    "AGUASCALIENTES",
+    "BAJA CALIFORNIA",
+    "CAMPECHE",
+    "CHIAPAS",
+    "CIUDAD DE MEXICO",
+    "COAHUILA DE ZARAGOZA",
+    "COLIMA",
+    "DURANGO",
+    "GUERRERO",
+    "HIDALGO",
+    "MICHOACAN DE OCAMPO",
+    "MORELOS",
+    "NAYARIT",
+    "NUEVO LEON",
+    "OAXACA",
+    "QUERETARO",
+    "QUINTANA ROO",
+    "SAN LUIS POTOSI",
+    "SINALOA",
+    "SONORA",
+    "TABASCO",
+    "TAMAULIPAS",
+    "TLAXCALA",
+    "VERACRUZ DE IGNACIO DE LA LLAVE",
+    "YUCATAN",
+    "ZACATECAS"
+  ],
+  "reserved_final_test_used": false,
+  "method": "5-fold StratifiedGroupKFold geográfico; estados de validación ausentes del entrenamiento de cada fold",
+  "parameters": {
+    "iterations_max": 60,
+    "depth": 5,
+    "learning_rate": 0.06,
+    "l2_leaf_reg": 6,
+    "seed": 42
+  },
+  "sqrt_class_weights": {
+    "0 a 10": 1.0,
+    "11 a 50": 2.805596123108911,
+    "51 o más": 6.321121057895619
+  },
+  "configurations": {
+    "ponderacion_moderada_raiz": [
+      {
+        "fold": 1,
+        "validation_states": [
+          "CIUDAD DE MEXICO"
+        ],
+        "train_rows": 89572,
+        "validation_rows": 31264,
+        "best_iteration": 0,
+        "fit_seconds": 8.4,
+        "class_weights": [
+          1.0,
+          2.805596123108911,
+          6.321121057895619
+        ],
+        "accuracy": 0.7245713920163767,
+        "balanced_accuracy": 0.5231936921690999,
+        "macro_f1": 0.44608498702681837,
+        "per_class": {
+          "0 a 10": {
+            "precision": 0.8562613430127042,
+            "recall": 0.8369865173854766,
+            "f1": 0.8465142241980822,
+            "support": 25366
+          },
+          "11 a 50": {
+            "precision": 0.23546511627906977,
+            "recall": 0.20242214532871972,
+            "f1": 0.217696919578251,
+            "support": 5202
+          },
+          "51 o más": {
+            "precision": 0.18477716574862293,
+            "recall": 0.5301724137931034,
+            "f1": 0.2740438173041218,
+            "support": 696
+          }
+        },
+        "confusion_matrix": [
+          [
+            21231,
+            3289,
+            846
+          ],
+          [
+            3367,
+            1053,
+            782
+          ],
+          [
+            197,
+            130,
+            369
+          ]
+        ]
+      },
+      {
+        "fold": 2,
+        "validation_states": [
+          "COAHUILA DE ZARAGOZA",
+          "DURANGO",
+          "OAXACA",
+          "SAN LUIS POTOSI",
+          "TAMAULIPAS"
+        ],
+        "train_rows": 98887,
+        "validation_rows": 21949,
+        "best_iteration": 3,
+        "fit_seconds": 8.98,
+        "class_weights": [
+          1.0,
+          2.805596123108911,
+          6.321121057895619
+        ],
+        "accuracy": 0.850289307029933,
+        "balanced_accuracy": 0.5564003637663082,
+        "macro_f1": 0.5061939171510793,
+        "per_class": {
+          "0 a 10": {
+            "precision": 0.9383218534752661,
+            "recall": 0.9092839805825242,
+            "f1": 0.9235747303543914,
+            "support": 19776
+          },
+          "11 a 50": {
+            "precision": 0.2331386086032926,
+            "recall": 0.2599171107164002,
+            "f1": 0.2458006718924972,
+            "support": 1689
+          },
+          "51 o más": {
+            "precision": 0.2682926829268293,
+            "recall": 0.5,
+            "f1": 0.3492063492063492,
+            "support": 484
+          }
+        },
+        "confusion_matrix": [
+          [
+            17982,
+            1363,
+            431
+          ],
+          [
+            1021,
+            439,
+            229
+          ],
+          [
+            161,
+            81,
+            242
+          ]
+        ]
+      },
+      {
+        "fold": 3,
+        "validation_states": [
+          "AGUASCALIENTES",
+          "MICHOACAN DE OCAMPO",
+          "MORELOS",
+          "QUERETARO",
+          "QUINTANA ROO",
+          "SONORA",
+          "YUCATAN"
+        ],
+        "train_rows": 96428,
+        "validation_rows": 24408,
+        "best_iteration": 0,
+        "fit_seconds": 4.66,
+        "class_weights": [
+          1.0,
+          2.805596123108911,
+          6.321121057895619
+        ],
+        "accuracy": 0.7858079318256309,
+        "balanced_accuracy": 0.5410470220211385,
+        "macro_f1": 0.48364134592909086,
+        "per_class": {
+          "0 a 10": {
+            "precision": 0.9389986268089152,
+            "recall": 0.8290510608533458,
+            "f1": 0.8806062557269868,
+            "support": 21445
+          },
+          "11 a 50": {
+            "precision": 0.26893617021276595,
+            "recall": 0.5092667203867849,
+            "f1": 0.3519910888331941,
+            "support": 2482
+          },
+          "51 o más": {
+            "precision": 0.17700258397932817,
+            "recall": 0.28482328482328484,
+            "f1": 0.21832669322709164,
+            "support": 481
+          }
+        },
+        "confusion_matrix": [
+          [
+            17779,
+            3218,
+            448
+          ],
+          [
+            1029,
+            1264,
+            189
+          ],
+          [
+            126,
+            218,
+            137
+          ]
+        ]
+      },
+      {
+        "fold": 4,
+        "validation_states": [
+          "CAMPECHE",
+          "COLIMA",
+          "GUERRERO",
+          "HIDALGO",
+          "NAYARIT",
+          "NUEVO LEON",
+          "TABASCO",
+          "TLAXCALA",
+          "ZACATECAS"
+        ],
+        "train_rows": 98590,
+        "validation_rows": 22246,
+        "best_iteration": 7,
+        "fit_seconds": 4.46,
+        "class_weights": [
+          1.0,
+          2.805596123108911,
+          6.321121057895619
+        ],
+        "accuracy": 0.7332554167041266,
+        "balanced_accuracy": 0.5851947876202445,
+        "macro_f1": 0.4545681772352757,
+        "per_class": {
+          "0 a 10": {
+            "precision": 0.9618465031216498,
+            "recall": 0.7603948549207299,
+            "f1": 0.8493387164137547,
+            "support": 20058
+          },
+          "11 a 50": {
+            "precision": 0.16049871363546409,
+            "recall": 0.47426900584795323,
+            "f1": 0.23983439302084875,
+            "support": 1710
+          },
+          "51 o más": {
+            "precision": 0.18637724550898205,
+            "recall": 0.5209205020920502,
+            "f1": 0.2745314222712238,
+            "support": 478
+          }
+        },
+        "confusion_matrix": [
+          [
+            15252,
+            4091,
+            715
+          ],
+          [
+            527,
+            811,
+            372
+          ],
+          [
+            78,
+            151,
+            249
+          ]
+        ]
+      },
+      {
+        "fold": 5,
+        "validation_states": [
+          "BAJA CALIFORNIA",
+          "CHIAPAS",
+          "SINALOA",
+          "VERACRUZ DE IGNACIO DE LA LLAVE"
+        ],
+        "train_rows": 99867,
+        "validation_rows": 20969,
+        "best_iteration": 34,
+        "fit_seconds": 5.27,
+        "class_weights": [
+          1.0,
+          2.805596123108911,
+          6.321121057895619
+        ],
+        "accuracy": 0.8571701082550431,
+        "balanced_accuracy": 0.5280338042860786,
+        "macro_f1": 0.5029173609627203,
+        "per_class": {
+          "0 a 10": {
+            "precision": 0.9026314423625889,
+            "recall": 0.9534016775396086,
+            "f1": 0.9273221712701291,
+            "support": 18241
+          },
+          "11 a 50": {
+            "precision": 0.3930957683741648,
+            "recall": 0.15744870651204282,
+            "f1": 0.2248407643312102,
+            "support": 2242
+          },
+          "51 o más": {
+            "precision": 0.2860696517412935,
+            "recall": 0.4732510288065844,
+            "f1": 0.35658914728682173,
+            "support": 486
+          }
+        },
+        "confusion_matrix": [
+          [
+            17391,
+            482,
+            368
+          ],
+          [
+            1683,
+            353,
+            206
+          ],
+          [
+            193,
+            63,
+            230
+          ]
+        ]
+      }
+    ]
+  },
+  "mean_metrics": {
+    "ponderacion_moderada_raiz": {
+      "accuracy": 0.790218831166222,
+      "balanced_accuracy": 0.5467739339725739,
+      "macro_f1": 0.4786811576609969,
+      "per_class": {
+        "0 a 10": {
+          "precision": 0.9196119537562248,
+          "recall": 0.8578236182563371,
+          "f1": 0.8854712195926687
+        },
+        "11 a 50": {
+          "precision": 0.25822687542095146,
+          "recall": 0.32066473775838017,
+          "f1": 0.2560327675312003
+        },
+        "51 o más": {
+          "precision": 0.22050386598101118,
+          "recall": 0.46183344590300457,
+          "f1": 0.2945394858591216
+        }
+      }
+    }
+  },
+  "total_seconds": 31.96
+}

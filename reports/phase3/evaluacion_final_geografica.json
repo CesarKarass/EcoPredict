@@ -1,0 +1,128 @@
+{
+  "status": "completed",
+  "evaluated_at_utc": "2026-12-01T17:31:00.959503+00:00",
+  "source": "SIEM octubre 2025 — datos.gob.mx",
+  "source_scope": "La fuente de datos del proyecto se limita a datos.gob.mx.",
+  "evaluation_method": "Prueba geográfica reservada por estados; entrenamiento solo con los estados de desarrollo.",
+  "final_test_used_for_training_or_tuning": false,
+  "final_test_rows": 47568,
+  "development_rows": 120836,
+  "model_fit_rows": 89572,
+  "internal_validation_rows": 31264,
+  "internal_validation_states": [
+    "CIUDAD DE MEXICO"
+  ],
+  "best_iteration": 4,
+  "recommended_production_iterations": 5,
+  "development_states": [
+    "AGUASCALIENTES",
+    "BAJA CALIFORNIA",
+    "CAMPECHE",
+    "CHIAPAS",
+    "CIUDAD DE MEXICO",
+    "COAHUILA DE ZARAGOZA",
+    "COLIMA",
+    "DURANGO",
+    "GUERRERO",
+    "HIDALGO",
+    "MICHOACAN DE OCAMPO",
+    "MORELOS",
+    "NAYARIT",
+    "NUEVO LEON",
+    "OAXACA",
+    "QUERETARO",
+    "QUINTANA ROO",
+    "SAN LUIS POTOSI",
+    "SINALOA",
+    "SONORA",
+    "TABASCO",
+    "TAMAULIPAS",
+    "TLAXCALA",
+    "VERACRUZ DE IGNACIO DE LA LLAVE",
+    "YUCATAN",
+    "ZACATECAS"
+  ],
+  "final_test_states": [
+    "BAJA CALIFORNIA SUR",
+    "CHIHUAHUA",
+    "GUANAJUATO",
+    "JALISCO",
+    "MEXICO",
+    "PUEBLA"
+  ],
+  "features": [
+    "estado",
+    "municipio",
+    "scian",
+    "cp",
+    "giro"
+  ],
+  "classes": [
+    "0 a 10",
+    "11 a 50",
+    "51 o más"
+  ],
+  "parameters": {
+    "model": "CatBoostClassifier",
+    "iterations_max": 600,
+    "iterations_selected_by_internal_validation": 5,
+    "depth": 5,
+    "learning_rate": 0.02,
+    "l2_leaf_reg": 6,
+    "class_weighting": "raíz cuadrada de frecuencia inversa, calculada solo en entrenamiento interno",
+    "class_weights": {
+      "0 a 10": 1.0,
+      "11 a 50": 3.1288155335311694,
+      "51 o más": 6.42054762695237
+    },
+    "random_seed": 42
+  },
+  "metrics": {
+    "accuracy": 0.7735452404978137,
+    "balanced_accuracy": 0.6267231261923719,
+    "macro_f1": 0.5227565817329191,
+    "per_class": {
+      "0 a 10": {
+        "precision": 0.9518848643124788,
+        "recall": 0.8111710491303612,
+        "f1": 0.8759125994227278,
+        "support": 41339
+      },
+      "11 a 50": {
+        "precision": 0.27207946447851433,
+        "recall": 0.5157593123209169,
+        "f1": 0.356234096692112,
+        "support": 4886
+      },
+      "51 o más": {
+        "precision": 0.24139051332033787,
+        "recall": 0.5532390171258377,
+        "f1": 0.33612304908391766,
+        "support": 1343
+      }
+    },
+    "confusion_matrix": [
+      [
+        33533,
+        6372,
+        1434
+      ],
+      [
+        1465,
+        2520,
+        901
+      ],
+      [
+        230,
+        370,
+        743
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "0 a 10",
+      "11 a 50",
+      "51 o más"
+    ]
+  },
+  "interpretation": "Esta medición estima la generalización a estados no vistos. No es una garantía de precisión para cada establecimiento ni una probabilidad calibrada."
+}

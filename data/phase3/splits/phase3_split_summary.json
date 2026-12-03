@@ -1,0 +1,256 @@
+{
+  "seed": 42,
+  "source": "SIEM octubre 2025 — datos.gob.mx",
+  "strategy": "6 estados reservados para prueba final + StratifiedGroupKFold de 5 folds por estado",
+  "final_test_states": [
+    "BAJA CALIFORNIA SUR",
+    "CHIHUAHUA",
+    "GUANAJUATO",
+    "JALISCO",
+    "MEXICO",
+    "PUEBLA"
+  ],
+  "development_states": [
+    "AGUASCALIENTES",
+    "BAJA CALIFORNIA",
+    "CAMPECHE",
+    "CHIAPAS",
+    "CIUDAD DE MEXICO",
+    "COAHUILA DE ZARAGOZA",
+    "COLIMA",
+    "DURANGO",
+    "GUERRERO",
+    "HIDALGO",
+    "MICHOACAN DE OCAMPO",
+    "MORELOS",
+    "NAYARIT",
+    "NUEVO LEON",
+    "OAXACA",
+    "QUERETARO",
+    "QUINTANA ROO",
+    "SAN LUIS POTOSI",
+    "SINALOA",
+    "SONORA",
+    "TABASCO",
+    "TAMAULIPAS",
+    "TLAXCALA",
+    "VERACRUZ DE IGNACIO DE LA LLAVE",
+    "YUCATAN",
+    "ZACATECAS"
+  ],
+  "development_rows": 120836,
+  "final_test_rows": 47568,
+  "development_target_counts": {
+    "0 a 10": 104886,
+    "11 a 50": 13325,
+    "51 o más": 2625
+  },
+  "final_test_target_counts": {
+    "0 a 10": 41339,
+    "11 a 50": 4886,
+    "51 o más": 1343
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "train_states": [
+        "AGUASCALIENTES",
+        "BAJA CALIFORNIA",
+        "CAMPECHE",
+        "CHIAPAS",
+        "COAHUILA DE ZARAGOZA",
+        "COLIMA",
+        "DURANGO",
+        "GUERRERO",
+        "HIDALGO",
+        "MICHOACAN DE OCAMPO",
+        "MORELOS",
+        "NAYARIT",
+        "NUEVO LEON",
+        "OAXACA",
+        "QUERETARO",
+        "QUINTANA ROO",
+        "SAN LUIS POTOSI",
+        "SINALOA",
+        "SONORA",
+        "TABASCO",
+        "TAMAULIPAS",
+        "TLAXCALA",
+        "VERACRUZ DE IGNACIO DE LA LLAVE",
+        "YUCATAN",
+        "ZACATECAS"
+      ],
+      "validation_states": [
+        "CIUDAD DE MEXICO"
+      ],
+      "train_rows": 89572,
+      "validation_rows": 31264,
+      "validation_target_counts": {
+        "0 a 10": 25366,
+        "11 a 50": 5202,
+        "51 o más": 696
+      }
+    },
+    {
+      "fold": 2,
+      "train_states": [
+        "AGUASCALIENTES",
+        "BAJA CALIFORNIA",
+        "CAMPECHE",
+        "CHIAPAS",
+        "CIUDAD DE MEXICO",
+        "COLIMA",
+        "GUERRERO",
+        "HIDALGO",
+        "MICHOACAN DE OCAMPO",
+        "MORELOS",
+        "NAYARIT",
+        "NUEVO LEON",
+        "QUERETARO",
+        "QUINTANA ROO",
+        "SINALOA",
+        "SONORA",
+        "TABASCO",
+        "TLAXCALA",
+        "VERACRUZ DE IGNACIO DE LA LLAVE",
+        "YUCATAN",
+        "ZACATECAS"
+      ],
+      "validation_states": [
+        "COAHUILA DE ZARAGOZA",
+        "DURANGO",
+        "OAXACA",
+        "SAN LUIS POTOSI",
+        "TAMAULIPAS"
+      ],
+      "train_rows": 98887,
+      "validation_rows": 21949,
+      "validation_target_counts": {
+        "0 a 10": 19776,
+        "11 a 50": 1689,
+        "51 o más": 484
+      }
+    },
+    {
+      "fold": 3,
+      "train_states": [
+        "BAJA CALIFORNIA",
+        "CAMPECHE",
+        "CHIAPAS",
+        "CIUDAD DE MEXICO",
+        "COAHUILA DE ZARAGOZA",
+        "COLIMA",
+        "DURANGO",
+        "GUERRERO",
+        "HIDALGO",
+        "NAYARIT",
+        "NUEVO LEON",
+        "OAXACA",
+        "SAN LUIS POTOSI",
+        "SINALOA",
+        "TABASCO",
+        "TAMAULIPAS",
+        "TLAXCALA",
+        "VERACRUZ DE IGNACIO DE LA LLAVE",
+        "ZACATECAS"
+      ],
+      "validation_states": [
+        "AGUASCALIENTES",
+        "MICHOACAN DE OCAMPO",
+        "MORELOS",
+        "QUERETARO",
+        "QUINTANA ROO",
+        "SONORA",
+        "YUCATAN"
+      ],
+      "train_rows": 96428,
+      "validation_rows": 24408,
+      "validation_target_counts": {
+        "0 a 10": 21445,
+        "11 a 50": 2482,
+        "51 o más": 481
+      }
+    },
+    {
+      "fold": 4,
+      "train_states": [
+        "AGUASCALIENTES",
+        "BAJA CALIFORNIA",
+        "CHIAPAS",
+        "CIUDAD DE MEXICO",
+        "COAHUILA DE ZARAGOZA",
+        "DURANGO",
+        "MICHOACAN DE OCAMPO",
+        "MORELOS",
+        "OAXACA",
+        "QUERETARO",
+        "QUINTANA ROO",
+        "SAN LUIS POTOSI",
+        "SINALOA",
+        "SONORA",
+        "TAMAULIPAS",
+        "VERACRUZ DE IGNACIO DE LA LLAVE",
+        "YUCATAN"
+      ],
+      "validation_states": [
+        "CAMPECHE",
+        "COLIMA",
+        "GUERRERO",
+        "HIDALGO",
+        "NAYARIT",
+        "NUEVO LEON",
+        "TABASCO",
+        "TLAXCALA",
+        "ZACATECAS"
+      ],
+      "train_rows": 98590,
+      "validation_rows": 22246,
+      "validation_target_counts": {
+        "0 a 10": 20058,
+        "11 a 50": 1710,
+        "51 o más": 478
+      }
+    },
+    {
+      "fold": 5,
+      "train_states": [
+        "AGUASCALIENTES",
+        "CAMPECHE",
+        "CIUDAD DE MEXICO",
+        "COAHUILA DE ZARAGOZA",
+        "COLIMA",
+        "DURANGO",
+        "GUERRERO",
+        "HIDALGO",
+        "MICHOACAN DE OCAMPO",
+        "MORELOS",
+        "NAYARIT",
+        "NUEVO LEON",
+        "OAXACA",
+        "QUERETARO",
+        "QUINTANA ROO",
+        "SAN LUIS POTOSI",
+        "SONORA",
+        "TABASCO",
+        "TAMAULIPAS",
+        "TLAXCALA",
+        "YUCATAN",
+        "ZACATECAS"
+      ],
+      "validation_states": [
+        "BAJA CALIFORNIA",
+        "CHIAPAS",
+        "SINALOA",
+        "VERACRUZ DE IGNACIO DE LA LLAVE"
+      ],
+      "train_rows": 99867,
+      "validation_rows": 20969,
+      "validation_target_counts": {
+        "0 a 10": 18241,
+        "11 a 50": 2242,
+        "51 o más": 486
+      }
+    }
+  ],
+  "warning": "No usar phase3_final_test_LOCKED.csv para elegir hiperparámetros, umbrales ni pesos. Ejecutar evaluate_final.py una sola vez al cerrar el modelo."
+}

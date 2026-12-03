@@ -1,0 +1,54 @@
+[
+  {
+    "source_file": "datosgob_2024.csv",
+    "source_version": "SIEM_2024",
+    "rows_original": 147851,
+    "exact_duplicates_removed": 334,
+    "rows_after_exact_deduplication": 147517,
+    "rows_dropped_missing_critical_fields": 0,
+    "rows_model_ready": 147517,
+    "states": 32,
+    "municipalities": 1139,
+    "scian_codes": 680,
+    "postal_codes_valid": 146888,
+    "postal_codes_missing_or_invalid": 629,
+    "giro_missing_or_placeholder": 266,
+    "target_counts": {
+      "0 a 10": 125707,
+      "11 a 50": 17406,
+      "51 o más": 4404
+    },
+    "target_percentages": {
+      "0 a 10": 85.215,
+      "11 a 50": 11.799,
+      "51 o más": 2.985
+    },
+    "output_file": "/mnt/data/EcoPredict_Completo/data/phase3/processed/siem_2024_modelado.csv"
+  },
+  {
+    "source_file": "datosgob_SIEM_202510.csv",
+    "source_version": "SIEM_2025_10",
+    "rows_original": 169125,
+    "exact_duplicates_removed": 721,
+    "rows_after_exact_deduplication": 168404,
+    "rows_dropped_missing_critical_fields": 0,
+    "rows_model_ready": 168404,
+    "states": 32,
+    "municipalities": 1121,
+    "scian_codes": 683,
+    "postal_codes_valid": 166015,
+    "postal_codes_missing_or_invalid": 2389,
+    "giro_missing_or_placeholder": 164,
+    "target_counts": {
+      "0 a 10": 146225,
+      "11 a 50": 18211,
+      "51 o más": 3968
+    },
+    "target_percentages": {
+      "0 a 10": 86.83,
+      "11 a 50": 10.814,
+      "51 o más": 2.356
+    },
+    "output_file": "/mnt/data/EcoPredict_Completo/data/phase3/processed/siem_2025_modelado.csv"
+  }
+]

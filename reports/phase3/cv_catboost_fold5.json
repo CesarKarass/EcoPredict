@@ -1,0 +1,149 @@
+{
+  "completed_folds": [
+    5
+  ],
+  "source": "SIEM octubre 2025 — datos.gob.mx",
+  "data_file": "/mnt/data/EcoPredict_Fase3_Kit/data/phase3/processed/siem_2025_modelado.csv",
+  "features": [
+    "estado",
+    "municipio",
+    "scian",
+    "cp",
+    "giro"
+  ],
+  "labels": [
+    "0 a 10",
+    "11 a 50",
+    "51 o más"
+  ],
+  "development_rows": 120836,
+  "development_states": [
+    "AGUASCALIENTES",
+    "BAJA CALIFORNIA",
+    "CAMPECHE",
+    "CHIAPAS",
+    "CIUDAD DE MEXICO",
+    "COAHUILA DE ZARAGOZA",
+    "COLIMA",
+    "DURANGO",
+    "GUERRERO",
+    "HIDALGO",
+    "MICHOACAN DE OCAMPO",
+    "MORELOS",
+    "NAYARIT",
+    "NUEVO LEON",
+    "OAXACA",
+    "QUERETARO",
+    "QUINTANA ROO",
+    "SAN LUIS POTOSI",
+    "SINALOA",
+    "SONORA",
+    "TABASCO",
+    "TAMAULIPAS",
+    "TLAXCALA",
+    "VERACRUZ DE IGNACIO DE LA LLAVE",
+    "YUCATAN",
+    "ZACATECAS"
+  ],
+  "reserved_final_test_used": false,
+  "method": "5-fold StratifiedGroupKFold geográfico; estados de validación ausentes del entrenamiento de cada fold",
+  "parameters": {
+    "iterations_max": 60,
+    "depth": 5,
+    "learning_rate": 0.06,
+    "l2_leaf_reg": 6,
+    "seed": 42
+  },
+  "sqrt_class_weights": {
+    "0 a 10": 1.0,
+    "11 a 50": 2.805596123108911,
+    "51 o más": 6.321121057895619
+  },
+  "configurations": {
+    "ponderacion_moderada_raiz": [
+      {
+        "fold": 5,
+        "validation_states": [
+          "BAJA CALIFORNIA",
+          "CHIAPAS",
+          "SINALOA",
+          "VERACRUZ DE IGNACIO DE LA LLAVE"
+        ],
+        "train_rows": 99867,
+        "validation_rows": 20969,
+        "best_iteration": 34,
+        "fit_seconds": 9.21,
+        "class_weights": [
+          1.0,
+          2.805596123108911,
+          6.321121057895619
+        ],
+        "accuracy": 0.8571701082550431,
+        "balanced_accuracy": 0.5280338042860786,
+        "macro_f1": 0.5029173609627203,
+        "per_class": {
+          "0 a 10": {
+            "precision": 0.9026314423625889,
+            "recall": 0.9534016775396086,
+            "f1": 0.9273221712701291,
+            "support": 18241
+          },
+          "11 a 50": {
+            "precision": 0.3930957683741648,
+            "recall": 0.15744870651204282,
+            "f1": 0.2248407643312102,
+            "support": 2242
+          },
+          "51 o más": {
+            "precision": 0.2860696517412935,
+            "recall": 0.4732510288065844,
+            "f1": 0.35658914728682173,
+            "support": 486
+          }
+        },
+        "confusion_matrix": [
+          [
+            17391,
+            482,
+            368
+          ],
+          [
+            1683,
+            353,
+            206
+          ],
+          [
+            193,
+            63,
+            230
+          ]
+        ]
+      }
+    ]
+  },
+  "mean_metrics": {
+    "ponderacion_moderada_raiz": {
+      "accuracy": 0.8571701082550431,
+      "balanced_accuracy": 0.5280338042860786,
+      "macro_f1": 0.5029173609627203,
+      "per_class": {
+        "0 a 10": {
+          "precision": 0.9026314423625889,
+          "recall": 0.9534016775396086,
+          "f1": 0.9273221712701291
+        },
+        "11 a 50": {
+          "precision": 0.3930957683741648,
+          "recall": 0.15744870651204282,
+          "f1": 0.2248407643312102
+        },
+        "51 o más": {
+          "precision": 0.2860696517412935,
+          "recall": 0.4732510288065844,
+          "f1": 0.35658914728682173
+        }
+      }
+    }
+  },
+  "total_seconds": 9.26
+}
